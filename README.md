@@ -67,7 +67,7 @@
 | ------------- | ----------- |
 | `LAB-1/` | *([MatrixLabtask](https://github.com/Brycecio/Midterms-Lab/blob/main/Midterms/NARBAY_JOHN_BRYCE_LABTASK1.pdf))* |
 | `lab-2/` | *(add a short description here)* |
-| `lab-3/` | *(add a short description here)* |
+| `LAB-3/` | *([StudentGradeMan](https://github.com/Brycecio/Midterms-Lab/blob/main/Midterms/StudentGradeMan.java))* |
 
 ## 🎯 My Goal
 
