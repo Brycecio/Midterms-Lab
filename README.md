@@ -65,7 +65,7 @@
 
 | Folder / File | Description |
 | ------------- | ----------- |
-| `lab-1/` | *(add a short description here)* |
+| `LAB-1/` | *([MatrixLabtask](https://github.com/Brycecio/Midterms-Lab/blob/main/Midterms/LabTask1Matrix.java))* |
 | `lab-2/` | *(add a short description here)* |
 | `lab-3/` | *(add a short description here)* |
 
