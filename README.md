@@ -66,7 +66,7 @@
 | Folder / File | Description |
 | ------------- | ----------- |
 | `LAB-1/` | *([MatrixLabtask](https://github.com/Brycecio/Midterms-Lab/blob/main/Midterms/NARBAY_JOHN_BRYCE_LABTASK1.pdf))* |
-| `lab-2/` | *(add a short description here)* |
+| `LAB-2/` | *([3Dimensional](https://github.com/Brycecio/Midterms-Lab/blob/main/Midterms/LabTask_2.pdf))* |
 | `LAB-3/` | *([StudentGradeMan](https://github.com/Brycecio/Midterms-Lab/blob/main/Midterms/StudentGradeMan.java))* |
 
 ## 🎯 My Goal
